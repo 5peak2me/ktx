@@ -17,7 +17,7 @@
 val ktlintVersion = "1.6.0"
 
 initscript {
-    val spotlessVersion = "8.11.0"
+    val spotlessVersion = "8.12.0"
 
     repositories {
         mavenCentral()
